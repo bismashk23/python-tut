@@ -70,4 +70,46 @@ print(fact(m)) '''
 usd=int(input('enter usd value to convert to inr:'))
 convert(usd) '''
 
-#-----------------------------------------------------------------------------------
+#-----------------------RECURSION---------------------------------------------
+#when a function calls itself
+'''def show(n):
+    if(n==0): #base case
+        return 
+    print(n)
+    show(n-1)
+    #print("End") prints end in each layer while coming back from the layers 1-3. call stack.
+
+show(3)'''
+
+#------------------recurion factorial------------------------------------------
+'''eg: n=3
+#3!=1×2×3 therefore 1×....(n-1)×n
+hence, 3!=2!×3 -> n!=(n-1)!×n'''
+
+'''def fact(n):
+    if(n==1 or n==0):
+        return 1
+    return fact(n-1) * n #again call stack is used to return values after the function has called itself to 1 or 0
+
+print(fact(5)) '''
+
+#-------------------Qs.1----------------------------------------------------------
+#recursive function to calculate sum of first n natural numbers 
+''' def sum(n):
+    if(n==1):
+        return 1
+    return sum(n-1)+n
+
+print(sum(6)) '''
+
+#---------------------Qs.2--------------------------------------------------
+#print all elements in a list
+def li(list,idx=0):
+    if(idx==len(list)):
+        return 
+    print(list[idx])
+    li(list,idx+1)
+
+cities=["Mumbai","Delhi","Lucknow"]
+
+li(cities)
